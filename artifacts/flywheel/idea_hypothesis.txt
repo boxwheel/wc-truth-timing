@@ -1,0 +1,1 @@
+Hypothesis: If regulation-time scoring is evenly distributed, each 15-minute window should hold about one-sixth of World Cup regulation goals; the candidate surprising truth is that minutes 76-90 are the top window and exceed that baseline even after a six-bucket multiple-comparison guard.
