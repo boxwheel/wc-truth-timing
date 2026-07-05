@@ -1,0 +1,30 @@
+{
+  "claim": "Minutes 76-90 are the highest-scoring 15-minute regulation window in World Cup history.",
+  "verdict": "GREEN",
+  "total_goals_all_minutes": 2720,
+  "regulation_goals_n": 2649,
+  "extra_time_goals_excluded": 71,
+  "late_window": "76-90",
+  "late_goals": 579,
+  "late_share": 0.21857304643261607,
+  "late_share_ci95": [
+    0.203248685272176,
+    0.23471245068548663
+  ],
+  "equal_time_baseline": 0.16666666666666666,
+  "late_excess_pp": 5.1906379765949415,
+  "one_sided_binomial_p": 2.8220890129986683e-12,
+  "comparison_family": "six pre-declared 15-minute regulation windows",
+  "family_size": 6,
+  "bonferroni_p": 1.693253407799201e-11,
+  "top_window": "76-90",
+  "tournaments_where_76_90_is_top_or_tied": 14,
+  "tournament_count": 22,
+  "sensitivity_pre_2014_late_share": 0.21328996282527882,
+  "sensitivity_2014_2022_late_share": 0.2414486921529175,
+  "source_notes": [
+    "joshfjelstul/world-cup-database goals.csv covers normalized goal minutes through 2018 in the downloaded artifact.",
+    "piterfm/fifa-football-world-cup matches_1930_2022.csv supplies 2022 goal minutes; 2022 scorer parse reconstructs all 172 match goals exactly.",
+    "Extra-time goals are excluded from the six equal-length regulation-window test."
+  ]
+}
